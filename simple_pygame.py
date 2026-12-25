@@ -1,3 +1,5 @@
+
+
 import pygame
 import sys
 
@@ -34,12 +36,9 @@ while True:
         player_pos[1] -= player_speed
     if keys[pygame.K.DOWN] and player_pos[1] < height - player_size:
         player_pos[1] += player_speed
-
     #fill the background
     screen.fill(WHITE)
-
     #draw the player
     pygame.draw.rect(screen, BLUE, (player_pos[0], player_pos[1], player_size, player_size))
-
     #update the display
     pygame.display.flip()
